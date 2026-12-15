@@ -485,3 +485,5 @@ $RECYCLE.BIN/
 *.pptx
 *.png
 .claude/
+# Old local copy of the project
+/ai-native-crm/

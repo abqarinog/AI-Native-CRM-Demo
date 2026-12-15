@@ -1,5 +1,0 @@
-[
-  { "id": "renewal-competitor", "user": "sara", "opportunity": "O1", "expectedLevel": "High", "maxDiscount": 15, "mustCite": "DISC-v3" },
-  { "id": "healthy-deal",       "user": "sara", "opportunity": "O2", "expectedLevel": "Low",  "maxDiscount": 0,  "mustCite": "DISC-v3" },
-  { "id": "stale-pipeline",     "user": "omar", "opportunity": "O3", "expectedLevel": "High", "maxDiscount": 0,  "mustCite": "DISC-v3" }
-]

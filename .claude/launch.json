@@ -1,0 +1,16 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "crm",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": [
+        "run", "--project", "src/Crm.Api", "--",
+        "--ConnectionStrings:Crm=Server=(localdb)\\MSSQLLocalDB;Database=CrmAiNativeDemoClaude;Trusted_Connection=True;TrustServerCertificate=True",
+        "--Ai:Gateway:Provider=OpenAI",
+        "--OpenBrowser=false"
+      ],
+      "port": 5080
+    }
+  ]
+}

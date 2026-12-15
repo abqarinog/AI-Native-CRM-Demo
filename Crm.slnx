@@ -1,0 +1,17 @@
+<Solution>
+  <Project Path="src/Crm.Api/Crm.Api.csproj" />
+  <Project Path="src/Crm.Domain/Crm.Domain.csproj" />
+  <Project Path="src/Crm.Application/Crm.Application.csproj" />
+  <Project Path="src/Crm.Infrastructure/Crm.Infrastructure.csproj" />
+  <Project Path="src/Crm.AI.Orchestration/Crm.AI.Orchestration.csproj" />
+  <Project Path="src/Crm.AI.Context/Crm.AI.Context.csproj" />
+  <Project Path="src/Crm.AI.Knowledge/Crm.AI.Knowledge.csproj" />
+  <Project Path="src/Crm.AI.Memory/Crm.AI.Memory.csproj" />
+  <Project Path="src/Crm.AI.Tools/Crm.AI.Tools.csproj" />
+  <Project Path="src/Crm.AI.Guardrails/Crm.AI.Guardrails.csproj" />
+  <Project Path="src/Crm.AI.Gateway/Crm.AI.Gateway.csproj" />
+  <Project Path="src/Crm.AI.ControlPlane/Crm.AI.ControlPlane.csproj" />
+  <Project Path="src/Crm.AI.Observability/Crm.AI.Observability.csproj" />
+  <Project Path="src/Crm.AI.Evals/Crm.AI.Evals.csproj" />
+  <Project Path="tests/Crm.Tests/Crm.Tests.csproj" />
+</Solution>

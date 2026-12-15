@@ -480,3 +480,8 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# Local only: slide decks, images and editor settings
+*.pptx
+*.png
+.claude/

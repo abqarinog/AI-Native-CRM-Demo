@@ -2,8 +2,6 @@
 
 .NET 10 · Clean Architecture + AI runtime · SQL Server LocalDB · simulated model by default (offline, free), real OpenAI models optional.
 
-![Architecture by layer](docs/architecture-layers.png)
-
 ## Run
 
 ```powershell
